@@ -1,16 +1,15 @@
-## Hi there 👋
+# Martin Junior LOUAMBA KHEVINE — Khevine
 
-<!--
-**khevine21/khevine21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en Bachelor Administrateur d'Infrastructures Sécurisées @ ETNA  
+🔧 Support IT · Admin Systèmes & Réseaux · Développement Web  
+📍 Île-de-France · Disponible en alternance
 
-Here are some ideas to get you started:
+## Stack technique
+**Systèmes** : Linux Debian · Windows · Bash · Docker · VMware  
+**Réseaux** : TCP/IP · VLAN · DHCP · DNS · Cisco · GNS3  
+**Dev** : PHP · Python · JavaScript · React · HTML/CSS · SQL  
+**Outils** : Git · GitHub · VS Code · Figma · Microsoft 365
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Me contacter
+📧 louamb_m@etna-alternance.net  
+💼 [LinkedIn](https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3Bs539pgyqRpSCRXuI17Ec1g%3D%3D)
